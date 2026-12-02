@@ -130,26 +130,16 @@ A curated list of the best open-source AI video analytics software, real-time ob
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Palantir Video Analytics & AIP](https://palantir.com) - Enterprise multi-modal intelligence and operational decision platform fusing full-motion video (FMV), computer vision models, and live telemetry.
-
-* [Twelve Labs](https://twelvelabs.io) - Video understanding foundation model platform providing APIs for semantic video search, automated video summarization, chaptering, and moment classification.
-
-* [BriefCam (Canon)](https://briefcam.com) - Comprehensive video content analytics platform renowned for Video Synopsis, rapid forensic video review, real-time alerting, and business intelligence dashboards.
-
-* [Verkada](https://verkada.com) - Cloud-managed enterprise physical security platform combining smart cameras with edge AI people/vehicle analytics, license plate recognition, and access control.
-
-* [Rhombus](https://rhombus.com) - Cloud-managed enterprise video security and IoT sensor platform featuring AI-powered facial/license-plate search, anomaly detection, and open APIs.
-
-* [Avigilon (Motorola Solutions)](https://avigilon.com) - Enterprise physical security suite offering AI-powered unusual motion detection, appearance search, focus-of-attention alerts, and edge analytics.
-
-* [Cisco Meraki MV Smart Cameras](https://cisco.com) - Cloud-managed smart camera system featuring built-in edge machine learning for people counting, motion heatmaps, and object detection without external NVRs.
-
-* [Roboflow](https://roboflow.com) - End-to-end computer vision platform offering dataset management, hosted model training, visual Workflows, and edge/cloud deployment for video analytics.
-
-* [Clarifai](https://clarifai.com) - Enterprise AI platform providing full-lifecycle computer vision, multimodal video indexing, automated labeling, and edge-to-cloud inference.
-
-* [Chooch AI](https://chooch.com) - Enterprise computer vision and generative AI platform delivering real-time video analytics for workplace safety, retail, geospatial, and healthcare monitoring.
-
-* [Spot AI](https://spot.ai) - Cloud-connected AI camera and Video AI Agent platform turning security camera feeds into searchable operational intelligence for safety and operations teams.
+| Platform | Description | Company Size (Valuation / Revenue) | Starting Price | Free Tier / Trial Limit |
+| :--- | :--- | :--- | :--- | :--- |
+| [Palantir Video Analytics & AIP](https://palantir.com) | Enterprise multi-modal intelligence and operational decision platform fusing full-motion video (FMV), computer vision models, and live telemetry. | ~$400B–$420B Market Cap (~$8.15B est. 2026 rev) | Enterprise contracts (no public list price; multi-million-dollar TCV typical, outcome-based) | No self-serve free tier; multi-day AIP Bootcamps for enterprise evaluation |
+| [Cisco Meraki MV Smart Cameras](https://cisco.com) | Cloud-managed smart camera system featuring built-in edge machine learning for people counting, motion heatmaps, and object detection without external NVRs. | ~$360B–$385B Market Cap ($63.33B annual rev, Cisco) | ~$330/camera/yr (`LIC-MV` 1-yr license) + hardware; MV Sense add-on ~$150+/camera/yr | 90-day free hardware & cloud license evaluation program (free return shipping) |
+| [Avigilon (Motorola Solutions)](https://avigilon.com) | Enterprise physical security suite offering AI-powered unusual motion detection, appearance search, focus-of-attention alerts, and edge analytics. | ~$87B–$90B Market Cap ($11.7B annual rev, Motorola Solutions) | Quote-based per-camera Unity license or Alta cloud subscription (via integrators) | 30-day free trial program for qualified organizations (cloud cameras, sensors, Alta Visitor) |
+| [Verkada](https://verkada.com) | Cloud-managed enterprise physical security platform combining smart cameras with edge AI people/vehicle analytics, license plate recognition, and access control. | $5.8B Valuation ($1B+ annualized bookings, ~$250M–$350M+ est. ARR) | $249/camera/yr cloud license + hardware ($699+) | No self-serve free tier; on-site trial hardware kit / PoC via authorized integrators |
+| [Twelve Labs](https://twelvelabs.io) | Video understanding foundation model platform providing APIs for semantic video search, automated video summarization, chaptering, and moment classification. | ~$500M–$1B est. Valuation (~$4M–$15M est. ARR) | $29/mo (Plus, ~50 GB storage) / $99/mo (Pro, ~200 GB storage) + metered API | Free Forever: $0/mo, ~3 GB / 640 mins cumulative video indexing, basic rate limits |
+| [Clarifai](https://clarifai.com) | Enterprise AI platform providing full-lifecycle computer vision, multimodal video indexing, automated labeling, and edge-to-cloud inference. | $775M Peak Valuation (~$10M–$15M est. ARR; tech/team licensed to Nebius) | $30/mo (Essential, ~300k ops) / $300/mo (Professional, ~1M ops) | Community Free Forever: 1,000 inputs, 1,000 API ops/mo, 1 app |
+| [Rhombus](https://rhombus.com) | Cloud-managed enterprise video security and IoT sensor platform featuring AI-powered facial/license-plate search, anomaly detection, and open APIs. | ~$360M+ est. Valuation (~$38M–$44M est. ARR) | $149–$199+/camera/yr license + hardware ($399+) | 14-day free trial (1 camera + full cloud license, storage, free shipping & return) |
+| [Roboflow](https://roboflow.com) | End-to-end computer vision platform offering dataset management, hosted model training, visual Workflows, and edge/cloud deployment for video analytics. | ~$100M–$250M+ est. Valuation (~$5M–$12M est. ARR) | $39–$99/mo (Core/Starter credit packs) | Free Forever: $0/mo, 10 credits/mo (~30 training jobs, ~80k serverless API calls, ~10k auto-labels) |
+| [Spot AI](https://spot.ai) | Cloud-connected AI camera and Video AI Agent platform turning security camera feeds into searchable operational intelligence for safety and operations teams. | ~$100M–$250M est. Valuation (~$20M–$47.5M est. ARR) | ~$99/camera/mo (quote-based SaaS subscription) | No self-serve free trial; pilot / PoC evaluation via sales team |
+| [BriefCam (Canon)](https://briefcam.com) | Comprehensive video content analytics platform renowned for Video Synopsis, rapid forensic video review, real-time alerting, and business intelligence dashboards. | ~$90M Acquisition Price (by Canon; consolidated under Canon Network Video Solutions) | Partner-led quote (based on camera streams or concurrent users + 1st-yr maintenance) | No self-serve free trial; evaluated PoC / pilot via authorized system integrators |
+| [Chooch AI](https://chooch.com) | Enterprise computer vision and generative AI platform delivering real-time video analytics for workplace safety, retail, geospatial, and healthcare monitoring. | ~$20M–$25M+ Total Funding (~$6M–$17M est. ARR) | Quote-based B2B enterprise/SaaS pricing (cloud/edge & API usage) | Trial option for developer tools (e.g. ImageChat) + tailored enterprise demos |
